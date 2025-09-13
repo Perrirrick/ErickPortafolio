@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio Erick Vázquez</title>
+
+  <!-- Tipografías -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Playfair+Display&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Librerías externas -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+</head>
+<body>
+  <!-- Fondo de p5.js -->
+  <div id="p5-background"></div>
+
+  <!-- Contenedor principal con la tarjeta -->
+  <main class="card" id="info-card">
+    <!-- Foto circular -->
+    <div class="foto"></div>
+
+    <!-- Nombre -->
+    <h1 class="nombre">Erick Vázquez</h1>
+
+    <!-- Bio corta dentro de rectángulo -->
+    <div class="bio-box">
+      <p class="bio">
+        Hola, me presento: yo soy Erick Vázquez, un productor nacido en Irapuato. Estoy cursando la carrera de Producción Musical. 
+        Lo que más me apasiona es la música que creamos en México, desde los boleros hasta el mariachi. 
+        Actualmente tengo una clara preferencia hacia el género indie mexicano o el folk alternativo de este país, 
+        como lo es la música de Ed Maverick, Bratty, Kevin Kaarl, entre otros. 
+        Algo que me interesa es combinar la música que escuchamos con sonidos de la naturaleza, 
+        para transmitir emociones tanto desde la música como desde el mundo natural que nos rodea, 
+        tratando de mezclar lo indie con la elegancia de la música mexicana.
+      </p>
+    </div>
+
+    <!-- Botón interactivo -->
+    <button id="cta-btn">Explorar Portafolio</button>
+
+    <!-- Barra de redes sociales con fotos -->
+    <footer class="social-bar">
+      <a href="https://www.instagram.com/erick_5337/?hl=es-la" target="_blank" class="social-btn insta"></a>
+      <a href="https://www.facebook.com/erick.vazquez.14224094/" target="_blank" class="social-btn facebook"></a>
+      <a href="https://www.tiktok.com/@erickvazquez24?_t=ZS-8zeSotjyH96&_r=1" target="_blank" class="social-btn tiktok"></a>
+    </footer>
+  </main>
+
+  <!-- Ventana de Portafolio -->
+  <div id="portfolio-modal" class="modal">
+    <div class="modal-content">
+      <h2>Mi Portafolio</h2>
+      <video controls width="100%">
+        <source src="Duele.mp4" type="video/mp4">
+        Tu navegador no soporta video.
+      </video>
+      <video controls width="100%">
+        <source src="Fria.mp4" type="video/mp4">
+        Tu navegador no soporta video.
+      </video>
+      <button id="close-btn">Cerrar</button>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>

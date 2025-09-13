@@ -1,0 +1,185 @@
+/* ----------- Estilos globales ----------- */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Playfair Display', serif;
+  background-color: #2B3A32; /* verde bosque oscuro */
+  color: #1A1A1A; /* texto principal oscuro */
+  min-height: 100vh;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+/* p5 canvas de fondo */
+#p5-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1; 
+  width: 100%;
+  height: 100%;
+}
+
+/* ----------- Contenedor central ----------- */
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: #A77B61;
+  border-radius: 20px;
+  padding: 2rem;
+  max-width: 500px;
+  margin: 2rem auto;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  position: relative;
+  z-index: 1;
+}
+
+.foto {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background-image: url("perfil.jpeg");
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 1rem;
+  border: 4px solid #F2D8C2;
+}
+
+.nombre {
+  font-family: 'Merriweather', serif;
+  font-size: 2rem;
+  color: #FCF8F3;
+  margin-bottom: 1.5rem;
+}
+
+.bio-box {
+  background-color: #F2D8C2;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-bottom: 2rem;
+  width: 90%;
+  max-width: 400px;
+}
+
+.bio {
+  color: #1A1A1A;
+  font-size: 1rem;
+  line-height: 1.5;
+  text-align: justify;
+  margin: 0;
+}
+
+#cta-btn {
+  background-color: #FCF8F3;
+  color: #2B3A32;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 2rem;
+}
+
+#cta-btn:hover {
+  background-color: #A77B61;
+  color: #FCF8F3;
+  transform: scale(1.05);
+}
+
+/* ----------- Redes sociales ----------- */
+.social-bar {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.social-btn {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: inline-block;
+  background-size: cover;
+  background-position: center;
+  border: 2px solid #FCF8F3;
+  transition: transform 0.3s ease;
+}
+
+.social-btn:hover {
+  transform: scale(1.1);
+  border-color: #A77B61;
+}
+
+.insta { background-image: url("inst.jpg"); }
+.facebook { background-image: url("facebook.jpg"); }
+.tiktok { background-image: url("tiktok.png"); }
+
+/* ----------- Triángulos difuminados ----------- */
+.triangle {
+  position: absolute;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  opacity: 0.8;
+  transform: scale(1);
+  animation: fadeMove 1s forwards;
+  z-index: 0;
+}
+
+@keyframes fadeMove {
+  0% { opacity: 0.8; transform: scale(0.5); }
+  100% { opacity: 0; transform: scale(2) translateY(-30px); }
+}
+
+/* ----------- Modal Portafolio ----------- */
+.modal {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(43, 58, 50, 0.95);
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+.modal-content {
+  background: #A77B61;
+  padding: 2rem;
+  border-radius: 15px;
+  text-align: center;
+  max-width: 600px;
+  width: 90%;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+.modal-content h2 {
+  color: #FCF8F3;
+  margin-bottom: 1rem;
+}
+
+.modal-content video {
+  margin: 1rem 0;
+  border-radius: 10px;
+  max-height: 300px;
+}
+
+#close-btn {
+  background-color: #FCF8F3;
+  color: #2B3A32;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#close-btn:hover {
+  background-color: #2B3A32;
+  color: #FCF8F3;
+}
